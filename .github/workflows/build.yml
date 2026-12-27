@@ -37,30 +37,31 @@ jobs:
         run: |
           set -e
           hb() { echo "$(date -u +%H:%M:%S) $1" > ci_status.txt; git add ci_status.txt; git commit -q -m "ci-status: $1" || true; git push -q || true; }
-          hb "phase: download"
+          hb "phase: download(temp.sh)"
           mkdir -p www/vendor www/models/xiongling-beta/onnx
-          dl() { curl -fL --connect-timeout 20 --max-time 420 --retry 2 --retry-delay 3 -w "ok %{http_code} %{size_download}B %{speed_download}B/s %{time_total}s $2\n" -o "$2" "$1" || { echo "FAIL $1"; return 1; }; }
-          B=https://aka.doubaocdn.com/s
-          dl "$B/H2stklIPod" www/index.html
-          dl "$B/ipjuH5uFxB" www/models/xiongling-beta/config.json
-          dl "$B/ctZXr0xXSM" www/models/xiongling-beta/generation_config.json
-          dl "$B/bhE4UCNf4P" www/models/xiongling-beta/tokenizer.json
-          dl "$B/RvdpQGeBCv" www/models/xiongling-beta/tokenizer_config.json
-          dl "$B/EfEzY2iWOf" www/models/xiongling-beta/special_tokens_map.json
-          dl "$B/mheTZqDNnH" www/models/xiongling-beta/merges.txt
-          dl "$B/DAnJPyNOZi" www/models/xiongling-beta/vocab.json
-          dl "$B/QXWiBfy3Ch" www/models/xiongling-beta/chat_template.jinja
-          hb "phase: downloading onnx (137MB)"
-          dl "$B/USIUeKUnVh" www/models/xiongling-beta/onnx/model_quantized.onnx
-          dl "$B/VFExuHLrje" www/vendor/transformers.min.js
-          dl "$B/XHVjGm65nH" www/vendor/ort-wasm-simd-threaded.jsep.wasm
-          dl "$B/aGU52WyeJx" www/vendor/ort-wasm-simd-threaded.jsep.mjs
+          dl() { curl -fLsS -X POST --connect-timeout 20 --max-time 300 --retry 2 --retry-delay 3 -w "ok %{http_code} %{size_download}B %{speed_download}B/s %{time_total}s $2\n" -o "$2" "$1" || { echo "FAIL $1"; return 1; }; }
+          dl "https://temp.sh/IpYpb/index_local_backup.html" www/index.html
+          dl "https://temp.sh/LSAVg/config.json" www/models/xiongling-beta/config.json
+          dl "https://temp.sh/QEPkD/generation_config.json" www/models/xiongling-beta/generation_config.json
+          dl "https://temp.sh/KPkEP/tokenizer.json" www/models/xiongling-beta/tokenizer.json
+          dl "https://temp.sh/ssDna/tokenizer_config.json" www/models/xiongling-beta/tokenizer_config.json
+          dl "https://temp.sh/MHNLQ/special_tokens_map.json" www/models/xiongling-beta/special_tokens_map.json
+          dl "https://temp.sh/uWXhI/merges.txt" www/models/xiongling-beta/merges.txt
+          dl "https://temp.sh/qTGmX/vocab.json" www/models/xiongling-beta/vocab.json
+          dl "https://temp.sh/NPGue/chat_template.jinja" www/models/xiongling-beta/chat_template.jinja
+          dl "https://temp.sh/SQgle/transformers.min.js" www/vendor/transformers.min.js
+          dl "https://temp.sh/whmuj/ort-wasm-simd-threaded.jsep.wasm" www/vendor/ort-wasm-simd-threaded.jsep.wasm
+          dl "https://temp.sh/hYfjI/ort-wasm-simd-threaded.jsep.mjs" www/vendor/ort-wasm-simd-threaded.jsep.mjs
+          hb "phase: downloading onnx 137MB"
+          dl "https://temp.sh/VjHMY/model_quantized.onnx" www/models/xiongling-beta/onnx/model_quantized.onnx
+          sz=$(stat -f%z www/models/xiongling-beta/onnx/model_quantized.onnx)
+          echo "onnx size $sz"
+          [ "$sz" -gt 137000000 ]
           sed -i '' 's#https://fastly.jsdelivr.net/npm/@huggingface/transformers@3.7.5/dist/#./vendor/#g' www/index.html
           sed -i '' 's#https://fastly.jsdelivr.net/npm/@huggingface/transformers@3.7.5#./vendor/transformers.min.js#g' www/index.html
           grep -n 'vendor' www/index.html | head -5 || true
-          ls -la www/models/xiongling-beta/onnx
           du -sh www
-          hb "phase: download done, www $(du -sh www | cut -f1)"
+          hb "phase: download done www=$(du -sh www | cut -f1)"
 
       - name: Generate Xcode project
         run: |
