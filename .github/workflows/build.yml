@@ -20,6 +20,31 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
+      - name: Prepare bundled web app (offline model + libs)
+        run: |
+          set -e
+          mkdir -p www/vendor www/models/xiongling-beta/onnx
+          B=https://aka.doubaocdn.com/s
+          curl -fL --retry 3 -o www/index.html "$B/GmkjPVBfjm"
+          curl -fL --retry 3 -o www/models/xiongling-beta/config.json "$B/BD1rMoVpnk"
+          curl -fL --retry 3 -o www/models/xiongling-beta/generation_config.json "$B/cYuUO8eU71"
+          curl -fL --retry 3 -o www/models/xiongling-beta/tokenizer.json "$B/ueSonb7Z75"
+          curl -fL --retry 3 -o www/models/xiongling-beta/tokenizer_config.json "$B/XsRr2Mu61e"
+          curl -fL --retry 3 -o www/models/xiongling-beta/special_tokens_map.json "$B/482bdPQJ4U"
+          curl -fL --retry 3 -o www/models/xiongling-beta/merges.txt "$B/XQuAokXuvv"
+          curl -fL --retry 3 -o www/models/xiongling-beta/vocab.json "$B/BYTXh9NW0D"
+          curl -fL --retry 3 -o www/models/xiongling-beta/chat_template.jinja "$B/R7yHqfdyUy"
+          curl -fL --retry 3 -o www/models/xiongling-beta/onnx/model_quantized.onnx "$B/jdkeRlEHKV"
+          J=https://fastly.jsdelivr.net/npm/@huggingface/transformers@3.7.5/dist
+          curl -fL --retry 3 -o www/vendor/transformers.min.js "$J/transformers.min.js"
+          curl -fL --retry 3 -o www/vendor/ort-wasm-simd-threaded.jsep.wasm "$J/ort-wasm-simd-threaded.jsep.wasm"
+          curl -fL --retry 3 -o www/vendor/ort-wasm-simd-threaded.jsep.mjs "$J/ort-wasm-simd-threaded.jsep.mjs"
+          sed -i '' 's#https://fastly.jsdelivr.net/npm/@huggingface/transformers@3.7.5/dist/#./vendor/#g' www/index.html
+          sed -i '' 's#https://fastly.jsdelivr.net/npm/@huggingface/transformers@3.7.5#./vendor/transformers.min.js#g' www/index.html
+          grep -n 'vendor' www/index.html | head -5 || true
+          ls -la www/models/xiongling-beta/onnx
+          du -sh www
+
       - name: Generate Xcode project
         run: xcodegen generate 2>&1 | tee gen.log
 
@@ -41,11 +66,12 @@ jobs:
           set -e
           APP_PATH=$(find build/dd/Build/Products -name "*.app" -maxdepth 3 | head -1)
           echo "App path: $APP_PATH"
-          ls -laR "$APP_PATH" || true
           rm -rf build/Payload
           mkdir -p build/Payload
           cp -R "$APP_PATH" build/Payload/
-          cd build && zip -r XionglingBeta.ipa Payload
+          cp -R www "build/Payload/$(basename "$APP_PATH")/www"
+          du -sh "build/Payload/$(basename "$APP_PATH")/www"
+          cd build && zip -qr XionglingBeta.ipa Payload
           ls -la XionglingBeta.ipa
 
       - name: Create Release and upload IPA
@@ -55,14 +81,13 @@ jobs:
           name: xiongling-beta iOS v1.0.0
           files: build/XionglingBeta.ipa
 
-      - name: Commit logs and IPA back
+      - name: Commit logs
         if: always()
         run: |
           cp gen.log build.log ./ 2>/dev/null || true
-          cp build/XionglingBeta.ipa ./XionglingBeta.ipa 2>/dev/null || true
           git config user.email "ci@xiongling.local"
           git config user.name "xiongling-ci"
           git add -A
-          git commit -m "ci: logs + ipa" || echo "nothing to commit"
+          git commit -m "ci: logs" || echo "nothing to commit"
           git pull --rebase || true
           git push || true
