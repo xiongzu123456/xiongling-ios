@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
 
@@ -27,8 +27,8 @@ jobs:
       - name: Show Xcode
         run: |
           xcodebuild -version
-          echo "$(date -u +%H:%M:%S) started $GITHUB_SHA" > ci_status.txt
-          git add ci_status.txt && git commit -q -m "ci-status: start" && git push -q || true
+          echo "$(date -u +%H:%M:%S) started $GITHUB_SHA macos-14" > ci_status.txt
+          git add ci_status.txt && git commit -q -m "ci-status: start" && git pull --rebase -q || true; git push -q || true
 
       - name: Install XcodeGen
         run: brew install xcodegen
@@ -36,7 +36,7 @@ jobs:
       - name: Prepare bundled web app (offline model + libs)
         run: |
           set -e
-          hb() { echo "$(date -u +%H:%M:%S) $1" > ci_status.txt; git add ci_status.txt; git commit -q -m "ci-status: $1" || true; git push -q || true; }
+          hb() { echo "$(date -u +%H:%M:%S) $1" > ci_status.txt; git add ci_status.txt; git commit -q -m "ci-status: $1" || true; git pull --rebase -q || true; git push -q || true; }
           hb "phase: download(temp.sh)"
           mkdir -p www/vendor www/models/xiongling-beta/onnx
           dl() { curl -fLsS -X POST --connect-timeout 20 --max-time 300 --retry 2 --retry-delay 3 -w "ok %{http_code} %{size_download}B %{speed_download}B/s %{time_total}s $2\n" -o "$2" "$1" || { echo "FAIL $1"; return 1; }; }
@@ -68,14 +68,14 @@ jobs:
           xcodegen generate 2>&1 | tee gen.log
           echo "$(date -u +%H:%M:%S) phase: xcodegen done" > ci_status.txt
           git add ci_status.txt && git commit -q -m "ci-status: xcodegen" || true
-          git push -q || true
+          git pull --rebase -q || true; git push -q || true
 
       - name: Build (unsigned)
         run: |
           set -o pipefail
           echo "$(date -u +%H:%M:%S) phase: xcodebuild" > ci_status.txt
           git add ci_status.txt && git commit -q -m "ci-status: xcodebuild" || true
-          git push -q || true
+          git pull --rebase -q || true; git push -q || true
           xcodebuild build \
             -scheme XionglingBeta \
             -configuration Release \
@@ -101,7 +101,7 @@ jobs:
           cd ..
           echo "$(date -u +%H:%M:%S) phase: ipa packed $(ls -la build/XionglingBeta.ipa | awk '{print $5}')" > ci_status.txt
           git add ci_status.txt && git commit -q -m "ci-status: packed" || true
-          git push -q || true
+          git pull --rebase -q || true; git push -q || true
 
       - name: Create Release and upload IPA
         uses: softprops/action-gh-release@v2
