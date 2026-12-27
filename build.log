@@ -1,0 +1,329 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build -scheme XionglingBeta -configuration Release -destination generic/platform=iOS -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM=
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    DEVELOPMENT_TEAM = 
+
+2026-12-27 05:40:52.324 xcodebuild[1361:7179] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'XionglingBeta' in project 'XionglingBeta' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: cc561f6582ffbd749d12f5a263784d5a
+Build description path: /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XCBuildData/cc561f6582ffbd749d12f5a263784d5a.xcbuilddata
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta-58081ce769174b1346ee4cee102b1e91-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta-58081ce769174b1346ee4cee102b1e91-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyStaticMetadataFileList (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyMetadataFileList (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-project-headers.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-own-target-headers.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-generated-files.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-target-headers.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-non-framework-target-headers.hmap (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_const_extract_protocols.json (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftConstValuesFileList (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.LinkFileList (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-OutputFileMap.json (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    write-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-OutputFileMap.json
+
+MkDir /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /bin/mkdir -p /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app
+
+ProcessInfoPlistFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Info.plist /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Info.plist (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-infoPlistUtility /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Info.plist
+
+SwiftDriver XionglingBeta normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XionglingBeta -O -whole-module-optimization @/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios13.0 -g -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -F /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-generated-files.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-own-target-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-project-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h -working-directory /Users/runner/work/xiongling-ios/xiongling-ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation XionglingBeta normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XionglingBeta -O -whole-module-optimization @/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios13.0 -g -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -F /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-generated-files.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-own-target-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-project-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h -working-directory /Users/runner/work/xiongling-ios/xiongling-ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_AvailabilityInternal-95LEOR97FGO3RK28OM1JYPXY9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/DeveloperToolsSupport-14BKX960IL3HD19LUB68H6MUB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stddef-2HTCCCENV4H9BJRBGDY3U6D0D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdarg-DXMGZIKCJ630HX9PMUHYKBR1N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ptrauth-2IF8NKYGB5FD35RI1RODY5292.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdbool-LF03YUSO034WB935JDF8UZJN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_SwiftConcurrencyShims-7SPGGMWEVECDUBURGUVX8CQF3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/SwiftShims-5GDC4L7NHP7O6TQK89XEVYQXG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ptrcheck-2XPMGKCPIV287GNVLV7VBVD6N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_float-A2GWO5WSMNRFO3MZTBOCQD6GR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation1-E7S8KR40T61MOZX2UFBX3Q0MY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_limits-WJ9DPOKJZHQWEHYV5472GNZN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation2-AUYNSTVIG2FMVOUJWQ4KEYGML.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_tgmath-2YIUASF04ULNS99810N2L5Y64.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/sys_types-5NO1OZTY7STW5VJ24CVSOYY6A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdint-ACMXQYTVHF6MBCGR2Z8XM9YG7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation3-9KZUCNZ5SCH83GBILBB82W9SK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdatomic-38RVHH2BK53JHTGL5504ZD2NY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_intrinsics-1HYFIU4GC1CUULPL76XQYSTL3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_inttypes-3WLB2ULL5ES17Z13F07NMAC9E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Darwin-BPRX1TULRTWZ14PRBTIG96FVS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/simd-BX0IK4Q7M52ETL0LTEJ07FEF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ObjectiveC-WGYS0UT9FZASF52NYVOMBK7D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/MachO-3KTF4F8KIB7576VKPSYJJINE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os_object-B0DDW01FV09W9AXTIUHF4POPR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os_workgroup-24R5P9RZC7FB60CTK5GA05DQA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Dispatch-DCX6WHUNI67BWQ5WNH7GLLUK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Spatial-8QHDH085YAJGZOJD6X8FPJ6M6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/XPC-BG8C0NMBO5OYJBV9QUEVJ39I7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreFoundation-D6GH8B2TTNKPX6O111D44EDNA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/dnssd-AHEQJLXTEM4VJXC7ALYEI2B79.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os-7IYJ002W2906TP8C5TMYCZMDD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreGraphics-1FKHQI14ZEGLKVW05QKISVMTY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CFNetwork-78H8NRVTFVME2QVSKF8UZN1H2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Security-1K1J2VMC7B7YWQA9CQOAHRP6N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ImageIO-25KTP9H6DK0NHYQX4Y6YNVIVU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreText-19V9TFJ5R4TL8G7UFMAS87IZ8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Foundation-3JVOTO7AHP0T5Y3S830YF5TJR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UniformTypeIdentifiers-8OUDIGGORI25EUMB20482W4SG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Network-CFP7415EE8YT2L6RTC4SXCS7O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/OSLog-3GPO5X28OWEEOF9SGET1UBIVQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/DataDetection-7Q3PA0XU0FJ4CUKFWG806EYWR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreTransferable-E0MQIS7FK14IN6EBTU4JZCX5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Symbols-8ZARY1N8C4A6WMPSJPMUEZVI8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Accessibility-6D0USH9RH3521RW92TGMM79KK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/IOSurface-17ZF90PGEGIZZZYGKPGC95LZP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/FileProvider-B2P9RE0CIFQ58D3IUSKIPW9BN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UIUtilities-ETB5PD2Q52Y2EAYCNMVZWUD7C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UserNotifications-9RMNXU1HG51NMT97V0Y2YY01E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/OpenGLES-5KRUOMFCCU9IOBWSZSJANYRPL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Metal-4C2RFGT1GNITZUEWA1J698AD1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreVideo-740NZPR3KDMOHQQZNKY122VGY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreImage-45ZL5PHZH2FSHJZ8C69B2HU5P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/QuartzCore-4D853541LWYE3KZI7BUG43D73.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/SwiftUICore-EARR0F4575SCI71VBFEF9ZVP4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UIKit-7PJKO7S1O7X41H7JV2PKEASEA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/WebKit-AJTWRYXJYUTXFZXME9K1A6H0Y.pcm
+
+SwiftCompile normal arm64 Compiling\ AppDelegate.swift,\ SceneDelegate.swift,\ ViewController.swift /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/AppDelegate.swift /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/SceneDelegate.swift /Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/ViewController.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/WebKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Foundation-3JVOTO7AHP0T5Y3S830YF5TJR.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/sys_types-5NO1OZTY7STW5VJ24CVSOYY6A.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_tgmath-2YIUASF04ULNS99810N2L5Y64.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/WebKit-AJTWRYXJYUTXFZXME9K1A6H0Y.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation3-9KZUCNZ5SCH83GBILBB82W9SK.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/OpenGLES-5KRUOMFCCU9IOBWSZSJANYRPL.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ptrcheck-2XPMGKCPIV287GNVLV7VBVD6N.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreGraphics-1FKHQI14ZEGLKVW05QKISVMTY.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os_workgroup-24R5P9RZC7FB60CTK5GA05DQA.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdatomic-38RVHH2BK53JHTGL5504ZD2NY.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/simd-BX0IK4Q7M52ETL0LTEJ07FEF1.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Dispatch-DCX6WHUNI67BWQ5WNH7GLLUK.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CFNetwork-78H8NRVTFVME2QVSKF8UZN1H2.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Accessibility-6D0USH9RH3521RW92TGMM79KK.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Spatial-8QHDH085YAJGZOJD6X8FPJ6M6.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/OSLog-3GPO5X28OWEEOF9SGET1UBIVQ.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/XPC-BG8C0NMBO5OYJBV9QUEVJ39I7.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/DeveloperToolsSupport-14BKX960IL3HD19LUB68H6MUB.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/dnssd-AHEQJLXTEM4VJXC7ALYEI2B79.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation2-AUYNSTVIG2FMVOUJWQ4KEYGML.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/IOSurface-17ZF90PGEGIZZZYGKPGC95LZP.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/DataDetection-7Q3PA0XU0FJ4CUKFWG806EYWR.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UserNotifications-9RMNXU1HG51NMT97V0Y2YY01E.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_SwiftConcurrencyShims-7SPGGMWEVECDUBURGUVX8CQF3.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stddef-2HTCCCENV4H9BJRBGDY3U6D0D.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreText-19V9TFJ5R4TL8G7UFMAS87IZ8.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UniformTypeIdentifiers-8OUDIGGORI25EUMB20482W4SG.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Metal-4C2RFGT1GNITZUEWA1J698AD1.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreFoundation-D6GH8B2TTNKPX6O111D44EDNA.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/QuartzCore-4D853541LWYE3KZI7BUG43D73.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_DarwinFoundation1-E7S8KR40T61MOZX2UFBX3Q0MY.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_float-A2GWO5WSMNRFO3MZTBOCQD6GR.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Security-1K1J2VMC7B7YWQA9CQOAHRP6N.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreVideo-740NZPR3KDMOHQQZNKY122VGY.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Symbols-8ZARY1N8C4A6WMPSJPMUEZVI8.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdint-ACMXQYTVHF6MBCGR2Z8XM9YG7.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UIKit-7PJKO7S1O7X41H7JV2PKEASEA.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/SwiftUICore-EARR0F4575SCI71VBFEF9ZVP4.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_AvailabilityInternal-95LEOR97FGO3RK28OM1JYPXY9.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_inttypes-3WLB2ULL5ES17Z13F07NMAC9E.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreTransferable-E0MQIS7FK14IN6EBTU4JZCX5K.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ObjectiveC-WGYS0UT9FZASF52NYVOMBK7D.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/UIUtilities-ETB5PD2Q52Y2EAYCNMVZWUD7C.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os-7IYJ002W2906TP8C5TMYCZMDD.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_limits-WJ9DPOKJZHQWEHYV5472GNZN.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/FileProvider-B2P9RE0CIFQ58D3IUSKIPW9BN.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdbool-LF03YUSO034WB935JDF8UZJN.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Network-CFP7415EE8YT2L6RTC4SXCS7O.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Darwin-BPRX1TULRTWZ14PRBTIG96FVS.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/CoreImage-45ZL5PHZH2FSHJZ8C69B2HU5P.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_intrinsics-1HYFIU4GC1CUULPL76XQYSTL3.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/MachO-3KTF4F8KIB7576VKPSYJJINE.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/SwiftShims-5GDC4L7NHP7O6TQK89XEVYQXG.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ptrauth-2IF8NKYGB5FD35RI1RODY5292.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/ImageIO-25KTP9H6DK0NHYQX4Y6YNVIVU.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/_Builtin_stdarg-DXMGZIKCJ630HX9PMUHYKBR1N.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/os_object-B0DDW01FV09W9AXTIUHF4POPR.pcm /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-dependencies-1.json (in target 'XionglingBeta' from project 'XionglingBeta')
+
+CompileSwift normal arm64 (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    
+/Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/ViewController.swift:17:16: warning: 'mediaPlaybackRequiresUserAction' was deprecated in iOS 9.0
+        config.mediaPlaybackRequiresUserAction = false
+               ^
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppDelegate.swift, SceneDelegate.swift, ViewController.swift (in target 'XionglingBeta' from project 'XionglingBeta')
+
+SwiftDriver\ Compilation\ Requirements XionglingBeta normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XionglingBeta -O -whole-module-optimization @/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios13.0 -g -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -F /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-generated-files.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-own-target-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta-project-headers.hmap -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h -working-directory /Users/runner/work/xiongling-ios/xiongling-ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources/XionglingBeta-Swift.h /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h -o /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/DerivedSources/XionglingBeta-Swift.h
+
+Copy /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftdoc (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftdoc /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.abi.json (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.abi.json /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftsourceinfo (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftsourceinfo /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta normal (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios13.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -F/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos -filelist /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule @/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-linker-args.resp -o /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta
+
+GenerateDSYMFile /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app.dSYM /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta -o /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app.dSYM
+
+ExtractAppIntentsMetadata (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.9ofGr8/Metal.xctoolchain --module-name XionglingBeta --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 13.0 --bundle-identifier com.xiongling.beta --output /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app --target-triple arm64-apple-ios13.0 --binary-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta --dependency-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta_dependency_info.dat --stringsdata-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftFileList --metadata-file-list /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 05:41:05.163 appintentsmetadataprocessor[1745:8753] Starting appintentsmetadataprocessor export
+2026-12-27 05:41:05.176 appintentsmetadataprocessor[1745:8753] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/XionglingBeta --scan-folder /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Frameworks --scan-folder /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/PlugIns --scan-folder /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/SystemExtensions --scan-folder /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.9ofGr8/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-concurrency --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Info.plist --temp-dir-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/ssu --bundle-id com.xiongling.beta --product-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app --extracted-metadata-path /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Metadata.appintents --metadata-file-list /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/XionglingBeta.DependencyMetadataFileList --source-file /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app/Info.plist --archive-ssu-assets
+2026-12-27 05:41:05.236 appintentsnltrainingprocessor[1762:8797] Parsing options for appintentsnltrainingprocessor
+2026-12-27 05:41:05.237 appintentsnltrainingprocessor[1762:8797] Starting AppIntents SSU YAML Generation
+2026-12-27 05:41:05.244 appintentsnltrainingprocessor[1762:8797] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app
+
+Validate /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    builtin-validationUtility /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app -shallow-bundle -infoplist-subpath Info.plist
+warning: All interface orientations must be supported unless the app requires full screen. (in target 'XionglingBeta' from project 'XionglingBeta')
+warning: A launch storyboard or xib must be provided unless the app requires full screen. (in target 'XionglingBeta' from project 'XionglingBeta')
+
+Touch /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app (in target 'XionglingBeta' from project 'XionglingBeta')
+    cd /Users/runner/work/xiongling-ios/xiongling-ios
+    /usr/bin/touch -c /Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Products/Release-iphoneos/XionglingBeta.app
+
+** BUILD SUCCEEDED **
+

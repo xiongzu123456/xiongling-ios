@@ -1,0 +1,26 @@
+{
+  "" : {
+    "const-values" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.d",
+    "diagnostics" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.dia",
+    "emit-module-dependencies" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary-emit-module.dia",
+    "pch" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.swiftdeps"
+  },
+  "/Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/AppDelegate.swift" : {
+    "index-unit-output-path" : "/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/AppDelegate.o"
+  },
+  "/Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/SceneDelegate.swift" : {
+    "index-unit-output-path" : "/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/SceneDelegate.o"
+  },
+  "/Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/ViewController.swift" : {
+    "index-unit-output-path" : "/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/ViewController.o",
+    "llvm-bc" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/ViewController.bc",
+    "object" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/ViewController.o"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "/Users/runner/work/xiongling-ios/xiongling-ios/XionglingBeta/Sources/AppDelegate.swift" : {
+    "abi-baseline-json" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.abi.json",
+    "const-values" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.d",
+    "diagnostics" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-primary.dia",
+    "objc-header" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta-Swift.h",
+    "swiftdoc" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftdoc",
+    "swiftmodule" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftmodule",
+    "swiftsourceinfo" : "/Users/runner/work/xiongling-ios/xiongling-ios/build/dd/Build/Intermediates.noindex/XionglingBeta.build/Release-iphoneos/XionglingBeta.build/Objects-normal/arm64/XionglingBeta.swiftsourceinfo"
+  }
+}
